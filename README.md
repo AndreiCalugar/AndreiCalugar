@@ -13,6 +13,7 @@ Instagram comment-to-DM automation for Romanian creators and small businesses, b
 - Webhook delivery pipeline with a queue, retries, rate-limit handling and idempotent sending, so replies arrive inside Meta's 30-second window.
 - Stripe subscriptions in RON with automatic e-Factura invoices.
 - 41 production migrations, 265+ unit tests, Playwright end-to-end tests.
+- New: an AI agent that answers DMs from a business's own content (RAG on pgvector, Claude tool loop, grounding check, 100-case eval set). [Read the case study](https://github.com/AndreiCalugar/ai-dm-agent-case-study).
 - Next.js, TypeScript, Supabase/Postgres, Claude API, n8n in Docker on DigitalOcean. Private repository.
 
 **VeloMES** · software architect and developer, 2026 to present
