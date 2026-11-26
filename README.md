@@ -12,8 +12,8 @@ I design and ship production systems end to end, from customer conversations to 
 Instagram comment-to-DM automation for Romanian creators and small businesses, built solo on Meta's official Instagram Graph API.
 - Webhook delivery pipeline with a queue, retries, rate-limit handling and idempotent sending, so replies arrive inside Meta's 30-second window.
 - Stripe subscriptions in RON with automatic e-Factura invoices.
-- 41 production migrations, 265+ unit tests, Playwright end-to-end tests.
-- New: an AI agent that answers DMs from a business's own content (RAG on pgvector, Claude tool loop, grounding check, 100-case eval set). [Read the case study](https://github.com/AndreiCalugar/ai-dm-agent-case-study).
+- 41 production migrations, 322 unit tests, 19 Playwright end-to-end tests.
+- AI agent that answers DMs from each business's own content: RAG on pgvector with hybrid retrieval, a Claude tool loop, a deterministic grounding check and full tracing. 88/100 on a 100-case eval set, 0 of 10 prompt injections succeeded, 2.45 s median latency. [Read the case study](https://github.com/AndreiCalugar/ai-dm-agent-case-study).
 - Next.js, TypeScript, Supabase/Postgres, Claude API, n8n in Docker on DigitalOcean. Private repository.
 
 **VeloMES** · software architect and developer, 2026 to present
@@ -38,7 +38,7 @@ OzonBike, an e-bike tour booking site with an admin panel and a seasonal campaig
 ## Stack
 
 **Languages and frameworks:** TypeScript, JavaScript, Python, C#, React, Next.js, Node.js, Tailwind CSS
-**AI and LLM:** Claude API, OpenAI API, MCP, prompt engineering, LLM output verification
+**AI and LLM:** Claude API (tool use, structured outputs), RAG, vector search (pgvector), AI agents, LLM evals and observability, OpenAI API, MCP
 **Backend and data:** PostgreSQL, Supabase, plpgsql, schema design and migrations, webhooks, queues
 **Testing and delivery:** Vitest, Playwright, Cypress, Jest, Vercel, GitHub Actions, Docker
 
